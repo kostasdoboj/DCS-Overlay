@@ -8,8 +8,9 @@
   <a href="../../releases/latest"><b>⬇ Download the latest release</b></a>
 </p>
 
+<p align="center">
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/225da1ed-9e89-4622-81c5-d6a10128baba" />
-
+</p>
 
 ## Why
 
