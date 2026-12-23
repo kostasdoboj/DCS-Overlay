@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="docs/logo.png" width="128" alt="DCS Overlay icon">
-</p>
-
-<h1 align="center">DCS Overlay</h1>
-
-<p align="center">
   A live, read-only on-screen overlay for <b>DCS World</b>.<br>
   Shows any value <a href="https://github.com/DCS-Skunkworks/dcs-bios">DCS-BIOS</a> exports from your cockpit, plus timers, notes, a bullseye readout and marks.<br>
   It's drawn on top of the game in a click-through window and never touches the game.
