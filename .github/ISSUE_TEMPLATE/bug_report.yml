@@ -1,0 +1,35 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft
+      placeholder: e.g. F-16C_50, FA-18C_hornet, A-10C_2
+  - type: input
+    id: version
+    attributes:
+      label: DCS Overlay version
+      placeholder: e.g. v1.0.0
+  - type: dropdown
+    id: mode
+    attributes:
+      label: DCS display mode
+      options:
+        - Borderless
+        - Windowed
+        - Fullscreen
+        - VR
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages
+      description: Drag a screenshot in here, and copy any error message the app showed.
