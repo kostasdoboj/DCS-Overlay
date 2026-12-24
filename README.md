@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-[![Mission Doctor on Modhangar](https://modhangar.com/insignia/modhangar-en.png)](https://modhangar.com/mods/mission-doctor/)
+  <a href="https://modhangar.com/mods/dcs-overlay/"><img src="https://modhangar.com/insignia/modhangar-en.png" alt="DCS Overlay on Modhangar" /></a>
 </p>
 
 
