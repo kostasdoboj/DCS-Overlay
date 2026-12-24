@@ -10,9 +10,6 @@
 
 <p align="center">
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/225da1ed-9e89-4622-81c5-d6a10128baba" />
-</p>
-
-<p align="center">
 [![Mission Doctor on Modhangar](https://modhangar.com/insignia/modhangar-en.png)](https://modhangar.com/mods/mission-doctor/)
 </p>
 
