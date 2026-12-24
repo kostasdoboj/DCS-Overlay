@@ -12,6 +12,8 @@
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/225da1ed-9e89-4622-81c5-d6a10128baba" />
 </p>
 
+[![Mission Doctor on Modhangar](https://modhangar.com/insignia/modhangar-en.png)](https://modhangar.com/mods/mission-doctor/)
+
 ## Why
 
 - **It doesn't get in the way.** It only reads data. It never sends anything to DCS, never blocks a key or button, and lets your clicks pass through to the game.
